@@ -15,6 +15,6 @@ const zaam: CohortMember = {
     githubUrl: "https://github.com/zamzamjirow"
 };
 function introduce(member: CohortMember): string {
-    return `Hi, I'm ${member.name} from ${member.location}. My goals are ${member.goals.join(", ")}.`;
+return `Hi, I'm ${member.name} from ${member.location}. My goals are: ${member.goals.join(", ")}.`; ")}.`;
 }
 console.log(introduce(zaam));
